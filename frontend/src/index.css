@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-burgundy px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:bg-burgundy-dark focus:outline-none focus:ring-2 focus:ring-burgundy/30 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-blush-border bg-white px-5 py-2.5 text-sm font-semibold text-burgundy transition-all duration-200 hover:bg-blush focus:outline-none focus:ring-2 focus:ring-burgundy/20 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-champagne px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:brightness-95 focus:outline-none disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .input-field {
+    @apply w-full rounded-xl border border-stone-200 bg-white px-3.5 py-2.5 text-sm text-charcoal placeholder-stone-400 transition focus:border-burgundy focus:outline-none focus:ring-2 focus:ring-burgundy/15;
+  }
+
+  .card-elegant {
+    @apply rounded-2xl border border-blush-border/70 bg-white shadow-card;
+  }
+}
